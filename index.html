@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- LEFT -->
+      <div class="sidebar">
+        <button
+          onclick="
+            currentIndex = 0;
+            playSong();
+          "
+        >
+          Music 1
+        </button>
+        <button
+          onclick="
+            currentIndex = 1;
+            playSong();
+          "
+        >
+          Music 2
+        </button>
+        <button
+          onclick="
+            currentIndex = 2;
+            playSong();
+          "
+        >
+          Music 3
+        </button>
+        <button
+          onclick="
+            currentIndex = 3;
+            playSong();
+          "
+        >
+          Music 4
+        </button>
+        <button
+          onclick="
+            currentIndex = 4;
+            playSong();
+          "
+        >
+          Music 5
+        </button>
+        <button
+          onclick="
+            currentIndex = 5;
+            playSong();
+          "
+        >
+          Music 6
+        </button>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="card">
+        <div class="profile"></div>
+
+        <div class="line"></div>
+
+        <div class="bottom">
+          <button id="ortga">
+            <i class="fa-solid fa-backward"></i>
+          </button>
+
+          <button id="play">
+            <i class="fa-solid fa-play"></i>
+          </button>
+
+          <button id="oldga">
+            <i class="fa-solid fa-forward"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
